@@ -3,7 +3,7 @@
 ## 1. 功能列表
 
 **图片相关**
-[ ]  jpg,png,bmp位图导入,转换成gcode
+-[ ]  jpg,png,bmp位图导入,转换成gcode
 
 [ ]  svg,dxf矢量图导入,转换成gcode
 
