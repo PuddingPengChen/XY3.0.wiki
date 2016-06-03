@@ -21,6 +21,8 @@
 2. [Grbl固件](https://github.com/grbl/grbl)
    Grbl固件更轻巧，适合于Uno等低版本Arduino
 
+3. [上位机下位机Gcode协议](http://reprap.org/wiki/G-code/zh_cn)
+
 ### 2. 机械机构
 
 ## 3. 产品
